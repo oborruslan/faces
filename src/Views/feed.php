@@ -21,7 +21,7 @@
 
     <section class="feed-column">
         <section class="stories-card card">
-            <div class="card-heading"><h2><span>✦</span> Faces Stars</h2><a href="/explore">Vezi toți</a></div>
+            <div class="card-heading"><h2><span>✦</span> Povești de aproape</h2><a href="/explore">Vezi comunitatea</a></div>
             <div class="story-list">
                 <a class="story add-story" href="#composer"><span>＋</span><b>Adaugă</b></a>
                 <?php foreach ($stars as $star): ?>
@@ -49,7 +49,7 @@
             </form>
         </section>
 
-        <div class="feed-filter"><h1>Noutățile tale</h1><span>Relevante pentru tine</span></div>
+        <div class="feed-filter"><h1>Din comunitatea ta</h1><span>Ales pentru tine</span></div>
         <?php if (!$posts): ?>
             <section class="empty-state card"><span>✦</span><h2>Feedul tău așteaptă prima poveste</h2><p>Publică ceva sau adaugă câțiva oameni la prieteni.</p></section>
         <?php endif; ?>
@@ -58,7 +58,7 @@
 
     <aside class="right-column">
         <section class="card people-online">
-            <div class="card-heading"><h2>Oameni noi</h2><a href="/explore">Toți</a></div>
+            <div class="card-heading"><h2>Poate vă cunoașteți</h2><a href="/explore">Descoperă</a></div>
             <?php foreach ($suggestions as $person): ?>
                 <div class="person-row">
                     <a class="avatar <?= avatar_class((int) $person['id']) ?>" href="/profile?u=<?= rawurlencode($person['username']) ?>"><?= avatar_content($person) ?></a>
@@ -70,10 +70,10 @@
             <?php endforeach; ?>
         </section>
         <section class="card retro-card">
-            <span class="retro-year">2001 → <?= date('Y') ?></span>
-            <h2>Ții minte vechiul Faces?</h2>
-            <p>Păstrăm bucuria de a descoperi oameni, cu reguli și siguranță pentru prezent.</p>
-            <a href="/explore">Descoperă comunitatea →</a>
+            <span class="retro-year">COMUNITATEA +373</span>
+            <h2>Moldova, oriunde ai fi.</h2>
+            <p>Locul în care oamenii de acasă și cei din diasporă rămân aproape.</p>
+            <a href="/explore">Vezi cine e aici →</a>
         </section>
         <div class="right-links"><a href="/rules">Reguli</a><a href="/safety">Siguranță</a><a href="/privacy">Confidențialitate</a><span>© <?= date('Y') ?> Moldova Faces</span></div>
     </aside>
