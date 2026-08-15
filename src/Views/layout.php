@@ -7,7 +7,7 @@ $isFeedPage = $currentUser && $currentPath === '/';
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#2457c6">
+    <meta name="theme-color" content="#11182a">
     <meta name="description" content="Moldova Faces — comunitatea online pentru oamenii din Republica Moldova și diaspora cu număr moldovenesc.">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Moldova Faces — Oamenii noștri. Din nou împreună.">
@@ -16,8 +16,8 @@ $isFeedPage = $currentUser && $currentPath === '/';
     <meta property="og:image:alt" content="Moldova Faces — oameni conectați într-o comunitate locală">
     <meta name="twitter:card" content="summary_large_image">
     <title><?= e(($title ?? 'Acasă') . ' · ' . app_config('app.name')) ?></title>
-    <link rel="stylesheet" href="/assets/app.css?v=7">
-    <script src="/assets/app.js?v=7" defer></script>
+    <link rel="stylesheet" href="/assets/app.css?v=8">
+    <script src="/assets/app.js?v=8" defer></script>
 </head>
 <body class="<?= $currentUser ? 'is-authenticated' : 'is-guest' ?><?= $isFeedPage ? ' is-feed-page' : '' ?>">
 <header class="site-header">
@@ -25,7 +25,7 @@ $isFeedPage = $currentUser && $currentPath === '/';
         <?php if ($currentUser): ?>
             <a class="brand auth-brand" href="/" aria-label="Faces — Acasă">
                 <span class="auth-brand-mark" aria-hidden="true">F</span>
-                <span class="auth-brand-word">faces</span>
+                <span class="auth-brand-word"><b>faces</b><small>aproape de ai tăi</small></span>
             </a>
             <form class="header-search" action="/explore" method="get" role="search" data-global-search-form>
                 <button class="header-search-submit" type="submit" aria-label="Caută"></button>
